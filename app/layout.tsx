@@ -19,8 +19,10 @@ export const metadata: Metadata = {
       { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
       { url: '/icon.svg', type: 'image/svg+xml' },
     ],
-    apple: '/apple-icon.png',
+    apple: '/apple-touch-icon.png',
   },
+  manifest: '/manifest.webmanifest',
+  appleWebApp: { capable: true, title: 'Student Ops', statusBarStyle: 'default' },
 }
 
 export const viewport: Viewport = {
